@@ -50,6 +50,8 @@
     "sharp": "Sharp",
     "round": "Round",
     "arrowheads": "Arrowheads",
+    "arrowhead_start": "Start arrowhead",
+    "arrowhead_end": "End arrowhead",
     "arrowhead_none": "None",
     "arrowhead_arrow": "Arrow",
     "arrowhead_bar": "Bar",
