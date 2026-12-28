@@ -310,6 +310,7 @@ export function IconPicker<T>({
         <Popover.Trigger
           type="button"
           aria-label={label}
+          title={label}
           onClick={() => setActive(!isActive)}
           className={isActive ? "active" : ""}
         >
